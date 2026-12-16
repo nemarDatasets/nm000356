@@ -5,8 +5,8 @@
   "License": "CC-BY-4.0",
   "Authors": [
     "Ludovic Bellier",
-    "Anaïs Llorens",
-    "Déborah Marciano",
+    "Ana\u00efs Llorens",
+    "D\u00e9borah Marciano",
     "Aysegul Gunduz",
     "Gerwin Schalk",
     "Peter Brunner",
@@ -59,8 +59,9 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.5281/zenodo.7876019",
-      "URL": "https://zenodo.org/records/7876019"
+      "DOI": "10.5281/zenodo.7876019",
+      "URL": "https://zenodo.org/records/7876019",
+      "Version": "1"
     }
   ],
   "DatasetDOI": "10.82901/nemar.nm000356",
