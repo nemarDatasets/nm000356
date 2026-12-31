@@ -3,10 +3,12 @@
     "Description": "HFA is a robust-scaled, dimensionless envelope estimate (median removed, divided by the 10th-90th percentile range per sub-band, then averaged), so it has no physical unit."
   },
   "low_cutoff": {
-    "Description": "n/a: no high-pass filter applies to the stored 100 Hz HFA envelope. The 70-150 Hz band it was extracted from is in the ieeg.json SoftwareFilters."
+    "Description": "n/a: no high-pass filter applies to the stored 100 Hz HFA envelope. The 70-150 Hz band it was extracted from is in the ieeg.json SoftwareFilters.",
+    "Units": "Hz"
   },
   "high_cutoff": {
-    "Description": "n/a means not reported, not no low-pass: the authors' downsampling to 100 Hz (FieldTrip ft_resampledata, default method resample = MATLAB resample) applies an anti-aliasing low-pass whose cutoff is not reported (ieeg.json SoftwareFilters)."
+    "Description": "n/a means not reported, not no low-pass: the authors' downsampling to 100 Hz (FieldTrip ft_resampledata, default method resample = MATLAB resample) applies an anti-aliasing low-pass whose cutoff is not reported (ieeg.json SoftwareFilters).",
+    "Units": "Hz"
   },
   "status": {
     "Description": "bad = electrode flagged by the authors as noisy or epileptic (dataInfo.idxNoisyElecs / idxEpilepticElecs); the authors excluded these from their analyses. The HFA values are kept as released."
